@@ -129,7 +129,7 @@ Python 3.8+
 
 ## Протестированные игры
 
-Полный список — в файле [tested_games.txt](tested_games.txt).  
+Полный список в файле [tested_games.txt](tested_games.txt).  
 25+ игр от: Gameloft, EA Mobile, Konami, Namco и других.
 
 ## Лицензия
