@@ -1,0 +1,58 @@
+##########################################################################
+J2ME Audio Extractor — Tested Games
+##########################################################################
+
+##########################################################################
+## GAMELOFT (IGP engine)
+##########################################################################
+
+  Iron Man
+  Iron Man 2
+  Nitro Street Racing
+  Nitro Street Racing 2
+  Zombie Infection
+  Zombie Infection 2
+  Zombiewood
+  Gangstar
+  Gangstar 2: Kings of L.A.
+  Gangstar 3: Miami Vindication
+  Gangstar Rio: City of Saints
+
+##########################################################################
+## GAMELOFT (LZMA + ResInfo.bin)
+##########################################################################
+
+  Motocross Trial Extreme
+
+##########################################################################
+## OVERTAKER
+##########################################################################
+
+  The Overtaker 3D
+
+##########################################################################
+## BLIND SCAN
+##########################################################################
+
+  Transformers: Dark of the Moon      (EA Mobile)
+  Silent Hill: Orphan                 (Konami)
+  Nowhere                             (DeValley Entertainment)
+  Ridge Racer Drift                   (Namco)
+  Worms Armageddon (2011)             (Team17)
+  Medal of Honor (2010)               (EA Mobile)
+  Star Wars Cantina                   (Universomo)
+  Terminator Revenge                  (In-Fusio)
+  Честный гаишник                     (PageNet)
+  Prison Tycoon                       (THQ Wireless)
+  Ratatouille                         (THQ Wireless)
+  Ratatouille 2                       (THQ Wireless)
+
+##########################################################################
+## KNOWN LIMITATIONS
+##########################################################################
+
+  - Some JARs contain empty slots (size=0) — normal for multi-device builds,
+    correctly skipped.
+  - MP3 blind scan disabled by default (--mp3) due to false positives.
+    MP3 inside IGP packs is always extracted automatically.
+  - Non-standard engines may require player code analysis to add support.
