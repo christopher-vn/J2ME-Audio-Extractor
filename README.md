@@ -55,7 +55,7 @@ python j2me_audio_extractor.py info game.jar
 ## Requirements
 
 Python 3.8+  
-No third-party dependencies — uses only the standard library (`lzma`, `zipfile`, `struct`).
+No third-party dependencies uses only the standard library (`lzma`, `zipfile`, `struct`).
 
 ## Tested games
 
@@ -125,7 +125,7 @@ python j2me_audio_extractor.py info game.jar
 ## Требования
 
 Python 3.8+  
-Сторонние зависимости отсутствуют — используется только стандартная библиотека (`lzma`, `zipfile`, `struct`).
+Сторонние зависимости отсутствуют используется только стандартная библиотека (`lzma`, `zipfile`, `struct`).
 
 ## Протестированные игры
 
